@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BlokUsta — Gizlilik Politikası ve Veri Silme</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      margin: 0;
+      padding: 24px 16px;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 35, 66, 0.06);
+    }
+    h1 { color: #0f2342; margin-top: 0; }
+    h2 { color: #1e3a5f; margin-top: 28px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #047857;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .danger-box {
+      background: #fef2f2;
+      border-left: 4px solid #dc2626;
+      padding: 14px 16px;
+      border-radius: 8px;
+    }
+    ul { padding-left: 20px; }
+    footer { margin-top: 32px; font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Son Güncelleme: 26 Aralık 2026</span>
+    <h1>BlokUsta — Gizlilik Politikası ve Hesap Silme</h1>
+    <p>Bu sayfa, <strong>BlokUsta</strong> mobil oyununun kişisel verileri nasıl işlediğini, koruduğunu ve kullanıcıların verilerini nasıl kalıcı olarak silebileceğini açıklar.</p>
+
+    <h2>1. Toplanan Veriler ve Kullanım Amaçları</h2>
+    <ul>
+      <li><strong>Misafir Mod:</strong> Skor ve oyun ilerlemesi yalnızca cihazınızda saklanır; giriş yapmadıkça profil verileriniz Firestore'a gönderilmez.</li>
+      <li><strong>Google ile Giriş:</strong> Yalnızca Google kullanıcı kimliği (UID), görünen ad ve oyun içi ilerleme verileriniz (skorlar, günlük görevler, rozetler, envanter, elmas/reklam sayaçları) bulut senkronizasyonu amacıyla Firebase Firestore üzerinde saklanır.</li>
+      <li><strong>Reklam ve Analitik (Google AdMob, UMP, Firebase):</strong> Oyun ücretsiz olarak sunulur ve isteğe bağlı ödüllü reklamlar ile sınırlı sıklıkta geçiş reklamları içerebilir. Google AdMob reklam sunumu ve sahtecilik önleme amacıyla reklam kimliği (<code>AD_ID</code>) ve cihaz/etkileşim verilerini işleyebilir. Google UMP (User Messaging Platform) aracılığıyla gerekli bölgelerde kullanıcı onayı (GDPR/EEA/UK) alınır ve onay tercihleri Ayarlar menüsünden güncellenebilir. Firebase Analytics ve Remote Config yalnızca anonim oyun/reklam performans ölçümleri ve uzaktan denge ayarları için kullanılır.</li>
+      <li><strong>Uygulama İçi Satın Almalar:</strong> "Reklamları Kaldır" ve elmas paketleri Google Play Billing üzerinden işlenir; kart veya ödeme bilgileriniz geliştirici tarafından görülmez veya saklanmaz.</li>
+      <li><strong>İzinler:</strong> Uygulama yalnızca <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>VIBRATE</code> ve reklam/ölçüm uyumluluğu için <code>AD_ID</code> izinlerini kullanır. Konum, kamera, rehber, SMS veya depolama izni talep edilmez.</li>
+    </ul>
+
+    <h2>2. Veri Güvenliği ve Üçüncü Taraflar</h2>
+    <ul>
+      <li>Tüm bulut veri aktarımı <strong>HTTPS/TLS</strong> ile şifrelenir.</li>
+      <li>E-posta adresiniz ve oturum bilgileriniz uygulama hata günlüklerine yazılmaz ve cihaz yedeklemesine (Android Auto Backup) dahil edilmez.</li>
+      <li>"Reklamları Kaldır" satın alımı aktif olduğunda tüm zorunlu geçiş reklamları devre dışı bırakılır. Ödüllü reklamlar yalnızca oyuncunun kendi isteğiyle başlattığında gösterilir.</li>
+      <li>Üçüncü taraf hizmet sağlayıcıların gizlilik politikaları: Google Play Services, Google AdMob ve Firebase.</li>
+    </ul>
+
+    <h2 id="delete-account">3. Hesap ve Kişisel Veri Silme Talebi</h2>
+    <div class="danger-box">
+      <p><strong>Uygulama İçinden Anında Silme (Önerilen):</strong></p>
+      <ol>
+        <li>BlokUsta uygulamasını açın ve <strong>Skor / Profil</strong> sekmesine gidin.</li>
+        <li><strong>Gizlilik ve Veri Güvenliği</strong> kartındaki <strong>"Hesabımı ve Verilerimi Sil"</strong> (misafir kullanıcılar için <em>"Yerel Verilerimi Temizle"</em>) butonuna dokunun.</li>
+        <li>Onay verdiğinizde profiliniz, tüm skor geçmişiniz, günlük görevleriniz ve oturumunuz kalıcı olarak silinir.</li>
+      </ol>
+      <p><strong>Web Üzerinden Talep:</strong> Uygulamaya erişiminiz yoksa geliştirici destek e-posta adresine (Google Play mağaza sayfasındaki iletişim adresi) kayıtlı Google hesabınızın adını ve "BlokUsta Hesap Silme Talebi" konusunu içeren bir e-posta gönderebilirsiniz. Talebiniz en geç 7 iş günü içinde tamamlanır.</p>
+    </div>
+
+    <h2>4. Çocukların Gizliliği</h2>
+    <p>BlokUsta 13 yaş altı çocukları özel olarak hedeflemez ve bilerek çocuklardan kişisel veri toplamaz.</p>
+
+    <h2>5. İletişim</h2>
+    <p>Gizlilik ve kişisel verilerle ilgili sorularınız için Google Play Store sayfasında yer alan geliştirici iletişim e-posta adresinden bize ulaşabilirsiniz.</p>
+
+    <footer>© 2026 BlokUsta. Tüm hakları saklıdır.</footer>
+  </main>
+</body>
+</html>
